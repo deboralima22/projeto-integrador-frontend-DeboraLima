@@ -56,3 +56,17 @@ cd projeto-integrador-frontend-DeboraLima
 Projeto desenvolvido por Débora Lima como parte do Projeto Integrador da disciplina de Desenvolvimento Front-end para Web.
 
 GitHub: [@deboralima22](https://github.com/deboralima22)
+
+
+
+=======================================================================================
+###**Avaliação**
+Avaliador: José Paulo Romão
+
+O projeto é, acima de tudo, muito interessante. A ideia de um blog de viagens por si só já foge do padrão para projetos front-end, além de que é muito útil para qualquer pessoa que esteja planejando viajar, visto que possibilita ao usuário pesquisar sobre o local para onde ele(a) quer visitar e fazer uma busca aprofundada sobre, vendo os positivos e negativos.
+
+Outro ponto importante é ter cumprido com o que foi requisitado pelos documentos fornecidos. Essencialmente tudo que foi exigido está presente, desde o prompt exigido nas aulas 9 e 10 até o script que se integra no DOM exigido nas aulas 13 e 14.
+
+Não consegui notar nenhum erro ao ler projeto. Genuinamente não encontrei nenhum bug, erro de semântica ou algo faltando. Isso realmente me impressionou bastante.
+
+**Nota final: 5/5**
